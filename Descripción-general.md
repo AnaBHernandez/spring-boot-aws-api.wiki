@@ -13,8 +13,27 @@ Este proyecto implementa una API REST completa con Spring Boot para gestionar pr
 
 ## Diagrama de arquitectura
 
-[Puedes incluir aquí un diagrama simple que muestre la arquitectura]
-
++------------------+          +---------------+
+|                  |          |               |
+|  Usuario         +--------->+  Internet     |
+|                  |          |               |
++------------------+          +-------+-------+
+                                     |
+                                     v
++------------------+          +---------------+
+|                  |          |               |
+|  GitHub Actions  +--------->+  EC2 Instance |
+|  CI/CD Pipeline  |          |  (Docker)     |
+|                  |          |               |
++------------------+          +-------+-------+
+                                     |
+                                     v
+                              +---------------+
+                              |               |
+                              |  RDS MySQL    |
+                              |  Database     |
+                              |               |
+                              +---------------+
 ## Flujo de trabajo
 
 1. El usuario interactúa con la interfaz web alojada en EC2
