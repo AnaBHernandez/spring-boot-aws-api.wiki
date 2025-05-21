@@ -1,5 +1,3 @@
-# 🏛️ Diagrama de Arquitectura
-
 ## 📊 Arquitectura General
 
 La arquitectura de nuestra aplicación Spring Boot AWS API sigue un diseño moderno de microservicios con despliegue en AWS. A continuación se describe detalladamente cada componente y su interacción:
