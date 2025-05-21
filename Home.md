@@ -1,18 +1,25 @@
 # Spring Boot AWS API
 
-Este wiki contiene la documentación completa del proyecto Spring Boot AWS API, que incluye una API REST con operaciones CRUD para productos, desplegada en AWS EC2 con una base de datos MySQL en RDS.
+## Descripción del proyecto
+Esta aplicación implementa una API REST con Spring Boot para gestionar productos, con un frontend integrado, desplegada en AWS EC2 y conectada a una base de datos MySQL en RDS. El despliegue está automatizado mediante GitHub Actions.
 
-## Contenido
+## Tecnologías utilizadas
+- Backend: Java 17, Spring Boot 3.x, Spring Data JPA
+- Frontend: HTML5, CSS3, JavaScript
+- Base de datos: MySQL 8.0 (AWS RDS)
+- Infraestructura: AWS EC2, VPC, subredes, grupos de seguridad
+- CI/CD: GitHub Actions
+- Contenerización: Docker
 
-1. [Descripción general](./General-Description)
-2. [Tecnologías utilizadas](./Technologies)
-3. [Configuración del entorno de desarrollo local](./Local-Development-Setup)
-4. [Estructura del código](./Code-Structure)
-5. [Configuración de AWS](./AWS-Configuration)
-   - [VPC y Redes](./AWS-VPC-Network)
-   - [RDS MySQL](./AWS-RDS-MySQL)
-   - [EC2](./AWS-EC2)
-6. [CI/CD con GitHub Actions](./CI-CD-GitHub-Actions)
-7. [Pruebas y verificación](./Testing-Verification)
-8. [Troubleshooting](./Troubleshooting)
-9. [Referencias y recursos](./References-Resources)
+## Índice de documentación
+1. [Estructura del código](./Code-Structure)
+2. [Diagrama de arquitectura](./Architecture-Diagram)
+3. [Flujo de la aplicación](./Application-Flow)
+4. [Configuración de AWS](./AWS-Configuration)
+5. [Configuración CI/CD](./CICD-Configuration)
+6. [Manual de usuario](./User-Manual)
+7. [Guía de desarrollo](./Development-Guide)
+
+## Estudiante
+Nombre: Ana Belén Hernández
+Curso: Especialización en AWS
